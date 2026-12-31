@@ -1,0 +1,12 @@
+# ключи подписи: никогда не выкладывать
+keys/
+*.keystore
+*.jks
+*SECRET*
+# сборки и инструменты
+out/
+tools/
+*.apk
+*.aab
+*.zip
+__pycache__/
