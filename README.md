@@ -10,6 +10,7 @@ Android-приложение для учёта подписок и регуля�
 - `src/` — Java: напоминания, виджет, копии, работа с файлами
 - `res/` — ресурсы Android
 - `test/` — тесты
+- `video/` — скрипты демо-ролика (`docs/Platezhka-demo.mp4`, голос RHVoice Aleksandr-HQ, CC BY-SA 4.0)
 - `store/` — материалы для Google Play
 - `docs/` — страница скачивания (GitHub Pages) и APK
 
