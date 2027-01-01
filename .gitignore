@@ -7,6 +7,7 @@ keys/
 out/
 tools/
 *.apk
+!docs/*.apk
 *.aab
 *.zip
 __pycache__/
